@@ -1,0 +1,12 @@
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/*
+
+# Python junk
+__pycache__/
+*.pyc
+
+# Virtual Environments
+ai_vision/
+env/
+venv/
